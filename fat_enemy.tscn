@@ -1,0 +1,12 @@
+[gd_scene load_steps=3 format=3 uid="uid://d35a746c7lwll"]
+
+[ext_resource type="PackedScene" uid="uid://cdbnkybewbif5" path="res://scenes/enemy.tscn" id="1_qcwuo"]
+[ext_resource type="Texture2D" uid="uid://bfvf3chggwsp5" path="res://kenney_space-shooter-redux/PNG/Enemies/enemyGreen4.png" id="2_3o62s"]
+
+[node name="fat_enemy" instance=ExtResource("1_qcwuo")]
+speed = 33.0
+hp = 5
+points = 300
+
+[node name="Sprite2D" parent="." index="0"]
+texture = ExtResource("2_3o62s")
